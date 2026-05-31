@@ -7,7 +7,7 @@ import { defineConfig } from "vite";
 const dirname = path.dirname(fileURLToPath(import.meta.url));
 
 export default defineConfig({
-  base: "/Cardio-Ai-Mini-Project/",
+  base: "/Cardio-AI-Mini-Project/",
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
