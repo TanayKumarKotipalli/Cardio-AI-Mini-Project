@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.env
+.env.*
+*.log
+*.tsbuildinfo
+
+# Backend and draft files kept out of the current frontend-only release.
+*.py
+*.sql
+db.ts
+prediction.ts
+routers.ts
+schema.ts
+*.test.ts
+pasted_content.txt
+metadata.json
+PROJECT_DOCUMENTATION.md
+todo.md
+vite.config.ts
